@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.shadowking21.blockban.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "BlockBan.refmap.json",
+  "mixins": [
+    "LevelChunkSectionMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
